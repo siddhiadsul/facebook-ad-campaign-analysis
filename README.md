@@ -2,7 +2,7 @@
 
 An end-to-end analysis of 1,143 Facebook ads: data checking, SQL, metrics, rule-based budget recommendations and an interactive dashboard.
 
-**Live dashboard:** PASTE-YOUR-STREAMLIT-LINK-HERE
+**Live dashboard:** https://facebook-ad-campaign-analysisgit-n5gbnnrwjjeigxguvlxyg2.streamlit.app/
 
 ![Dashboard](dashboard.png)
 
